@@ -10,7 +10,7 @@ Clone into your ComfyUI `custom_nodes` directory:
 
 ```
 cd ComfyUI/custom_nodes
-git clone <repo-url> comfyui_replace_string_literals
+git clone https://github.com/SergeBekenkamp/ComfyUI-Combine-Strings-Template.git comfyui_replace_string_literals
 ```
 
 Restart ComfyUI. No extra dependencies.
